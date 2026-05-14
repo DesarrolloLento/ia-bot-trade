@@ -1,0 +1,11 @@
+flet
+requests
+flask
+gunicorn
+scikit-learn
+pandas
+numpy
+ta
+yfinance
+python-binance
+python-dotenv
